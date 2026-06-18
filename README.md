@@ -1,16 +1,20 @@
-## Hi there 👋
+# Juan Jose Rebollo Barranco
 
-<!--
-**jjrebollo/jjrebollo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+iOS Architect and Engineering Leader focused on scalable mobile systems, modular architecture, and high-quality Swift applications.
 
-Here are some ideas to get you started:
+I am a mobile engineering leader with 10+ years of experience in iOS development, architecture, and technical leadership. My background includes building enterprise mobile applications, defining scalable architectures, mentoring engineers, and improving delivery through reusable patterns, CI/CD, and engineering standards.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Focus Areas
+
+- iOS Architecture
+- Swift, SwiftUI, Combine
+- Modular Architecture
+- MVVM-C and Clean Architecture
+- CI/CD and Automation
+- Enterprise Mobility and Mobile Security
+- Technical Leadership and Mentoring
+
+## Selected Links
+
+- Portfolio: [jrebollo.dev](https://www.jrebollo.dev)
+- LinkedIn: [linkedin.com](https://www.linkedin.com/in/juan-jose-rebollo-barranco-80655929)
